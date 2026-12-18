@@ -34,9 +34,7 @@ public class LevelButton : MonoBehaviour
         int stars = Mathf.Clamp(data.Stars, 0, 3);
         for (int i = 0; i < 3; i++)
         {
-            bool bright = i < stars;
-            _brightStars[i].gameObject.SetActive(bright);
-            _darkStars[i].SetActive(!bright);
+            _brightStars[i].gameObject.SetActive(i < stars);
         }
     }
 
